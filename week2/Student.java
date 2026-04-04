@@ -2,7 +2,7 @@ package week2;
 //An Object is an instance of a class.
 //methods are functions defined in a class. They are used to perform operations on objects of that class. Methods can have parameters and return types, and they can be called on objects to execute specific actions or retrieve information. In Java, methods are defined within a class and can be invoked using the object of that class. They play a crucial role in encapsulating behavior and enabling interaction with objects in object-oriented programming.
 //This program defines a "Student" class with attributes for name, roll number, and section. It includes a constructor to initialize these attributes and a method to print the student's details. In the main method, three student objects are created with different values, and their details are printed to the console using the "printDetails" method.
-//program to illustraye objects, created some students as objects.
+//program to illustrate objects, created some students as objects.
 //This program defines a "Student" class with attributes for name, roll number, and section. It includes a constructor to initialize these attributes and a method to print the student's details. In the main method, three student objects are created with different values, and their details are printed to the console using the "printDetails" method.
 public class Student {
     //Declaring attributes
