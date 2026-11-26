@@ -13,7 +13,7 @@ public class Student {
   }
 
   void printDetails(){
-    System.out.println("Name: "+ name +",RegNo: " + regNo+ ",Course: "+course)
+    System.out.println("Name:  "+ name +",RegNo: " + regNo+ ",Course: "+course)
   }
 }
 
@@ -23,3 +23,4 @@ public class Main {
     Student s2 = new Student("Felix",121, "Java")
   }
 }
+
